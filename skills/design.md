@@ -164,7 +164,7 @@ canvas-design 适合非代码类的视觉需求：产品 Demo 截图美化、社
 
 ### Impeccable — 产品界面设计与审查
 
-Codex 可以用 Impeccable 梳理任务、评审界面和精修视觉细节。做 Figma 稿时，提供目标 Frame 和已有组件库，由 Figma 工具读写画布。浏览器运行和前端代码检查留到实现阶段。[Figma 出稿与评审流程](../workflows/figma-design-review.md) · [Impeccable 官方说明](https://github.com/pbakaus/impeccable)
+用 Impeccable 可以 梳理任务、评审界面和精修视觉细节。做 Figma 稿时，提供目标 Frame 和已有组件库，由 Figma 工具读写画布。浏览器运行和前端代码检查留到实现阶段。[Figma 出稿与评审流程](../workflows/figma-design-review.md) · [Impeccable 官方说明](https://github.com/pbakaus/impeccable)
 
 ---
 

@@ -16,7 +16,7 @@ stage: index
 
 | 工作流 | 适用场景 | 核心 Skills | 状态 |
 |--------|---------|------------|------|
-| [Figma 产品界面出稿与评审](./figma-design-review.md) | 新建产品稿或走查已有原型 | Codex、Impeccable、Figma | 操作指南 |
+| [Figma 产品界面出稿与评审](./figma-design-review.md) | 新建产品稿或走查已有原型 | Impeccable、Figma | 操作指南 |
 | [产品需求书编写](./product-spec.md) | PRD / 需求规格撰写 | 产品文档模板 | 已完成 |
 | [技术架构设计](./tech-architecture.md) | 系统架构、技术选型、ADR 决策 | 架构文档模板 | 已完成 |
 | [埋点与收入对账](./analytics-instrumentation.md) | 埋点规划、数据校验、收入对账 | 数据 schema、对账脚本 | 已完成 |

@@ -18,7 +18,7 @@ stage: domain
 | **brand-guidelines** | Anthropic 官方 | **推荐** | `npx skills add anthropics/claude-code --skill brand-guidelines` | 全平台 |
 | **canvas-design** | Anthropic 官方 | **推荐** | `npx skills add anthropics/claude-code --skill canvas-design` | PNG / PDF 输出 |
 | **frontend-design** | Anthropic 官方 | **推荐** | `npx skills add anthropics/claude-code --skill frontend-design` | Web |
-| **Impeccable** | pbakaus/impeccable | 视情况 | `npx skills add pbakaus/impeccable` | Web (Tailwind / CSS) |
+| **Impeccable** | pbakaus/impeccable | 视情况 | `npx skills add pbakaus/impeccable` | 产品 UI、Web 前端 |
 
 ::: tip 与前端 Skills 的关系
 本页聚焦**设计系统层面**（Token、主题、品牌、视觉资产）。具体的 Web UI 实现（排版、动效、无障碍）请参考 [前端开发 Skills](./frontend.md)。两者互补：设计系统定义「是什么」，前端 Skills 负责「怎么做」。
@@ -162,18 +162,9 @@ canvas-design 适合非代码类的视觉需求：产品 Demo 截图美化、社
 
 ## 视情况
 
-### Impeccable — Web 专属设计命令集
+### Impeccable — 产品界面设计与审查
 
-- **来源**: [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
-- **安装**: `npx skills add pbakaus/impeccable`
-
-详细评测见 → [前端开发 Skills](./frontend.md#impeccable-20-条设计命令覆盖全生命周期)
-
-在设计系统语境下，Impeccable 的 `/normalize` 命令特别有价值——它可以将不一致的 CSS 对齐到统一的 Design Token 体系。但注意：**仅适用于 Web 项目**（CSS/Tailwind）。
-
-::: danger 平台限制
-Impeccable 仅适用于 Web 项目。iOS / Flutter / 桌面应用请勿使用。
-:::
+Codex 可以用 Impeccable 梳理任务、评审界面和精修视觉细节。做 Figma 稿时，提供目标 Frame 和已有组件库，由 Figma 工具读写画布。浏览器运行和前端代码检查留到实现阶段。[Figma 出稿与评审流程](../workflows/figma-design-review.md) · [Impeccable 官方说明](https://github.com/pbakaus/impeccable)
 
 ---
 

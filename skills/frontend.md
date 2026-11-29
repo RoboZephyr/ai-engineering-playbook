@@ -22,7 +22,7 @@ stage: domain
 | **frontend-ui-engineering** | addyosmani/agent-skills | 视情况 | `npx skills add addyosmani/agent-skills` | Web 通用 |
 
 ::: warning Web Only 警告
-**Impeccable** 和 **ibelick/ui-skills** 仅适用于 Web 项目！它们硬编码了 CSS animations、Tailwind、ARIA 等 Web 专有技术。**不要**在 iOS/SwiftUI 或其他非 Web 项目中使用。
+本页的 CSS、Tailwind 和 ARIA 检查适用于 Web 实现。设计阶段可用 Impeccable 评审 Figma Frame，具体见 [Figma 出稿与评审](../workflows/figma-design-review.md)。
 :::
 
 ---
@@ -132,7 +132,7 @@ Impeccable 内置了明确的反模式排除列表：
 两者互补而非替代。frontend-design 提供宏观设计理念和约束，Impeccable 提供精细的执行命令。推荐同时安装，在 `CLAUDE.md` 中嵌入 frontend-design 的核心 prompt，用 Impeccable 的命令做具体操作。
 
 ::: danger 平台限制
-Impeccable 仅适用于 Web 项目。它硬编码了 CSS animations、Tailwind class、ARIA 属性等 Web 技术。iOS/SwiftUI/Flutter 项目请勿使用。
+在 Figma 阶段可以检查视觉层级、文案和状态。CSS、ARIA 与浏览器运行表现需要在实际 Web 页面上验证。
 :::
 
 ---
@@ -162,7 +162,7 @@ ui-skills 非常适合作为"修补型"工具配合 frontend-design 使用：
 - 分享链接没有预览卡片 → `/fixing-metadata`
 
 ::: danger 平台限制
-同 Impeccable，ui-skills 仅适用于 Web 项目（Tailwind、CSS、ARIA）。
+ui-skills 仅适用于 Web 项目（Tailwind、CSS、ARIA）。
 :::
 
 ---

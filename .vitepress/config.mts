@@ -82,6 +82,7 @@ export default defineConfig({
         text: '场景工作流',
         items: [
           { text: '概览', link: '/workflows/' },
+          { text: 'Figma 产品界面出稿与评审', link: '/workflows/figma-design-review' },
           { text: '产品需求书编写', link: '/workflows/product-spec' },
           { text: '技术架构设计', link: '/workflows/tech-architecture' },
           { text: '埋点与收入对账', link: '/workflows/analytics-instrumentation' },

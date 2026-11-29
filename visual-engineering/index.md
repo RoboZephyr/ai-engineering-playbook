@@ -28,6 +28,8 @@ stage: index
 
 ## 应用场景 {#applications}
 
+在 Figma 做产品界面时，参见 [Figma 产品界面出稿与评审](../workflows/figma-design-review.md)，从一条用户任务走到可编辑设计稿、评审和复查。
+
 ::: tip 方法论与应用的关系
 本板块沉淀的是**通用方法论**（输入文档分层、Visual Kit、反模式、AI 微指纹、设计审查），单独使用每条都成立。
 
